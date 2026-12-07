@@ -30,8 +30,9 @@ Les paiements devront se faire en espèces, par chèque ou chèques vacances.
 
 
 |:-------------- |:----:|
-Bateau monoplace | 17€  |
-Bateau biplace   | 27€  |
+Bateau monoplace | 20€  |
+Bateau biplace   | 30€  |
+
 
 ### Infos pratiques
 
